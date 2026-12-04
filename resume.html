@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Резюме - Самат</title>
+    <!-- Подключаем внешний файл стилей -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Используем класс для основного контейнера -->
+    <div class="container">
+      <!-- Используем ID для главного заголовка -->
+      <h1 id="main-title">О себе</h1>
+
+      <!-- Используем класс для картинки -->
+      <img src="images/photo.jpg" alt="Фото Самата" class="profile-img" />
+
+      <!-- Обычные теги -->
+      <h2>Главное</h2>
+      <p>
+        Имя: Самат <br />
+        Проживаю в г. Астана <br />
+        Уроженец г. Кембридж, штат Массачусетс <br />
+        Закончил университет
+      </p>
+
+      <h2>Контакты</h2>
+      <a href="https://wa.me/77779214896" class="whatsapp-link">
+        <img src="images/whatsapp.png" alt="WhatsApp" class="icon" />
+        Напишите в WhatsApp
+      </a>
+
+      <h2>Форма обратной связи</h2>
+      <!-- Форма связи с использованием классов -->
+      <form class="contact-form" action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Ваше имя:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Введите имя"
+            required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Ваш Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@mail.com"
+            required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Сообщение:</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Ваше сообщение..."
+            required></textarea>
+        </div>
+
+        <!-- Используем ID для кнопки отправки -->
+        <button type="submit" id="submit-btn">Отправить</button>
+      </form>
+    </div>
+  </body>
+</html>
