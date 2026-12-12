@@ -10,16 +10,13 @@ a {
 
 body {
   background-color: rgba(69, 234, 57, 0.801);
-  color: rgba(35, 126, 216, 0.877);
-  font-family: "Courier New", Courier, monospace;
+  color: rgba(131, 190, 249, 0.877);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
   font-size: 14px;
   margin: 0px;
 }
 
-header,
-footer,
-section,
-.section {
+section {
   background-color: white;
   padding: 10px;
   margin: 10px;

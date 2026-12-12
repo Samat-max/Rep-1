@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Самат</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+  </head>
+
+  <body class="bg-primary-subtle">
+    <header class="bg-dark text-white py-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <a href="#" class="navbar-brand text-white fs-4"> Мой сайт </a>
+        <span class="border-end"></span>
+
+        <nav class="d-flex gap-3">
+          <a href="#home" class="text-white text-decoration-none">Главная</a>
+          <a href="#about" class="text-white text-decoration-none">О нас</a>
+          <a href="#contacts" class="text-white text-decoration-none"
+            >Контакты</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="container my-4">
+      <!-- Главная -->
+      <section id="home" class="text-center mb-4">
+        <img
+          src="images.jpg"
+          alt="Самат"
+          width="150"
+          height="150"
+          class="rounded-circle img-thumbnail mb-3" />
+
+        <h1 class="text-primary">Добро пожаловать!</h1>
+
+        <p class="text-secondary">
+          Это моя личная HTML-страница, переписанная с помощью Bootstrap.
+        </p>
+
+        <a href="#about" class="btn btn-primary btn-lg"> Подробнее обо мне </a>
+      </section>
+
+      <!-- Контактная навигация -->
+      <div class="card mb-4">
+        <div class="card-body d-flex flex-wrap gap-3 justify-content-center">
+          <a href="/index.html" class="btn btn-outline-primary"> Главная </a>
+
+          <a
+            href="mailto:smart.castle.school@gmail.com"
+            class="btn btn-outline-primary">
+            Написать нам
+          </a>
+
+          <a href="tel:+7779214896" class="btn btn-outline-primary">
+            Позвоните нам
+          </a>
+
+          <a href="https://wa.me/77779214896" class="btn btn-success">
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Разделы страницы -->
+      <h2 class="mb-3">Разделы страницы</h2>
+
+      <div class="row g-4">
+        <!-- О себе -->
+        <div class="col-12">
+          <section id="about" class="card border-primary">
+            <div class="card-header bg-primary text-white">
+              <h3 class="mb-0">О себе</h3>
+            </div>
+
+            <div class="card-body">
+              <p>
+                <strong>Имя:</strong> Самат
+                <br />
+                <strong>Город проживания:</strong> Астана
+                <br />
+                <strong>Место рождения:</strong> Кембридж, штат Массачусетс
+                <br />
+                <strong>Образование:</strong> Закончил университет
+              </p>
+
+              <!-- Таблица -->
+              <h4 class="mt-4 mb-3">Таблица городов</h4>
+
+              <div class="table-responsive">
+                <table class="table table-bordered table-striped table-hover">
+                  <thead class="table-dark">
+                    <tr>
+                      <th>Города</th>
+                      <th>Область</th>
+                      <th>Население (млн ч.)</th>
+                    </tr>
+                  </thead>
+
+                  <tbody>
+                    <tr>
+                      <td>Алматы</td>
+                      <td>ГРЗ</td>
+                      <td>2500</td>
+                    </tr>
+
+                    <tr>
+                      <td>Актау</td>
+                      <td>Мангистауская</td>
+                      <td>200</td>
+                    </tr>
+
+                    <tr>
+                      <td>Туркестан</td>
+                      <td>ЮКО</td>
+                      <td>2000</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Контакты -->
+        <div class="col-md-6">
+          <section id="contacts" class="card h-100">
+            <div class="card-header bg-success text-white">
+              <h3 class="mb-0">Контакты</h3>
+            </div>
+
+            <div class="card-body">
+              <p>Свяжитесь со мной через WhatsApp:</p>
+
+              <a href="https://wa.me/77779214896" class="btn btn-success mb-2">
+                <img
+                  src="https://static.vecteezy.com/system/resources/thumbnails/073/542/153/small/transparent-and-white-whatsapp-logo-icon-vector.jpg"
+                  width="20"
+                  height="20"
+                  alt="WhatsApp" />
+
+                Напишите в WhatsApp
+              </a>
+
+              <br />
+
+              <a href="https://wa.me/77779214896" class="text-success">
+                Напишите в WhatsApp
+              </a>
+            </div>
+          </section>
+        </div>
+
+        <!-- Род занятий -->
+        <div class="col-md-6">
+          <section id="tegs" class="card h-100">
+            <div class="card-header bg-info text-white">
+              <h3 class="mb-0">Род занятий</h3>
+            </div>
+
+            <div class="card-body">
+              <ul class="list-group">
+                <li class="list-group-item">Рыбалка</li>
+
+                <li class="list-group-item">Охота</li>
+
+                <li class="list-group-item">Программирование</li>
+
+                <li class="list-group-item">
+                  Служба в подразделении морской пехоты
+                </li>
+              </ul>
+
+              <p class="mt-3 text-secondary">
+                В связи с секретностью вынужден закончить представление.
+              </p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Списки -->
+      <section class="card mt-4">
+        <div class="card-header">
+          <h3 class="mb-0">Список</h3>
+        </div>
+
+        <div class="card-body">
+          <h5>Маркированный список</h5>
+
+          <ul class="list-group mb-4">
+            <li class="list-group-item">Главное</li>
+            <li class="list-group-item">Род занятий</li>
+          </ul>
+
+          <h5>Нумерованный список</h5>
+
+          <ol class="list-group list-group-numbered">
+            <li class="list-group-item">Главное</li>
+            <li class="list-group-item">Род занятий</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Дополнительные ссылки -->
+      <section class="mt-4 mb-4">
+        <h3>Полезные ссылки</h3>
+
+        <a
+          href="https://www.google.com"
+          class="btn btn-outline-primary me-2 mb-2">
+          Перейти на Google
+        </a>
+
+        <a href="/index.html" class="btn btn-outline-secondary me-2 mb-2">
+          Главная страница
+        </a>
+
+        <a href="#tegs" class="btn btn-outline-success mb-2"> Чем занимаюсь </a>
+      </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="bg-dark text-white text-center py-3">
+      <p class="mb-0">Good bye! © 2026 Мой сайт</p>
+    </footer>
+
+    <!-- JavaScript Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
