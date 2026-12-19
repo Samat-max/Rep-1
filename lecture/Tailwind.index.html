@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мой сайт</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="m-0 bg-green-400 text-blue-700 font-sans text-sm">
+    <!-- Навигация -->
+    <header class="bg-gray-900 text-white py-4 mb-6">
+      <div class="max-w-6xl mx-auto px-4 flex justify-between items-center">
+        <a href="#" class="text-white no-underline text-2xl font-bold">
+          Мой сайт
+        </a>
+
+        <nav class="flex gap-4">
+          <a href="#" class="text-white no-underline hover:text-green-400"
+            >Главная</a
+          >
+          <a href="#" class="text-white no-underline hover:text-green-400"
+            >О нас</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4">
+      <!-- Фото -->
+      <div class="mb-5">
+        <img
+          src="images.jpg"
+          alt="Самат"
+          class="w-36 h-36 object-cover rounded-2xl shadow-lg" />
+      </div>
+
+      <!-- Контакты -->
+      <header class="flex flex-wrap gap-4 mb-6">
+        <a href="/index.html" class="text-red-700 hover:underline">Главная</a>
+
+        <a
+          href="mailto:smart.castle.school@gmail.com"
+          class="text-red-700 hover:underline">
+          Написать нам
+        </a>
+
+        <a href="tel:+7779214896" class="text-red-700 hover:underline">
+          Позвоните нам
+        </a>
+
+        <a
+          href="https://wa.me/77779214896"
+          class="text-green-800 hover:underline">
+          Напишите в WhatsApp
+        </a>
+      </header>
+
+      <!-- Заголовок -->
+      <h1 class="text-3xl font-bold text-blue-800 mb-4">Разделы страницы</h1>
+
+      <!-- О себе -->
+      <section
+        id="about"
+        class="bg-lime-600 text-white p-5 m-2 rounded-xl border-4 border-blue-900 shadow-md">
+        <h2 class="text-2xl font-bold mb-4">О себе</h2>
+
+        <p class="leading-7">
+          Имя: Самат<br />
+          Проживаю в г. Астана<br />
+          Уроженец г. Кембридж, штат Массачусетс<br />
+          Закончил университет
+        </p>
+
+        <!-- Таблица -->
+        <h3 id="table" class="text-xl font-bold mt-6 mb-3">Таблица</h3>
+
+        <div class="overflow-x-auto">
+          <table class="w-full border-collapse border border-white text-center">
+            <thead>
+              <tr class="bg-blue-900">
+                <th class="border border-white p-2">Города</th>
+                <th class="border border-white p-2">Область</th>
+                <th class="border border-white p-2">Население (млн ч.)</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td class="border border-white p-2">Алматы</td>
+                <td class="border border-white p-2">ГРЗ</td>
+                <td class="border border-white p-2">2500</td>
+              </tr>
+
+              <tr>
+                <td class="border border-white p-2">Актау</td>
+                <td class="border border-white p-2">Мангистау</td>
+                <td class="border border-white p-2">200</td>
+              </tr>
+
+              <tr>
+                <td class="border border-white p-2">Туркестан</td>
+                <td class="border border-white p-2">ЮКО</td>
+                <td class="border border-white p-2">2000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Контакты -->
+      <section
+        id="contacts"
+        class="bg-white p-5 m-2 rounded-xl border-4 border-cyan-400 shadow-md">
+        <h2 class="text-2xl font-bold mb-4 text-blue-800">Контакты</h2>
+
+        <div class="flex flex-col gap-3">
+          <a
+            href="https://wa.me/77779214896"
+            class="flex items-center gap-2 text-green-700 hover:underline">
+            <img
+              src="https://static.vecteezy.com/system/resources/thumbnails/073/542/153/small/transparent-and-white-whatsapp-logo-icon-vector.jpg"
+              alt="WhatsApp"
+              class="w-6 h-6 object-cover" />
+
+            Напишите в WhatsApp
+          </a>
+
+          <a
+            href="https://wa.me/77779214896"
+            class="flex items-center gap-2 text-green-700 hover:underline">
+            <img
+              src="images/whatsapp.jpg"
+              alt="WhatsApp"
+              class="w-6 h-6 object-cover" />
+
+            Напишите в WhatsApp
+          </a>
+        </div>
+      </section>
+
+      <!-- Род занятий -->
+      <div
+        id="tegs"
+        class="bg-white p-5 m-2 rounded-xl border-4 border-cyan-400">
+        <h3 class="text-xl font-bold mb-3 text-blue-800">Род занятий:</h3>
+
+        <p class="leading-7">
+          Рыбалка, охота<br />
+          Увлекаюсь программированием<br />
+          Служба в секретном подразделении морской пехоты<br />
+          В связи с секретностью вынужден закончить представление
+        </p>
+      </div>
+
+      <!-- Списки -->
+      <section class="bg-white p-5 m-2 rounded-xl border-4 border-cyan-400">
+        <h3 class="text-xl font-bold mb-3 text-blue-800">Список</h3>
+
+        <ul class="list-disc pl-6 mb-4">
+          <li>Главное</li>
+          <li>Род занятий</li>
+        </ul>
+
+        <ol class="list-decimal pl-6">
+          <li>Главное</li>
+          <li>Род занятий</li>
+        </ol>
+      </section>
+
+      <!-- Дополнительные ссылки -->
+      <div class="flex flex-col gap-3 p-5">
+        <a href="https://www.google.com" class="text-red-700 hover:underline">
+          Go to the sites
+        </a>
+
+        <a href="/index.html" class="text-red-700 hover:underline">
+          Main page
+        </a>
+
+        <a href="#tegs" class="text-red-700 hover:underline"> Чем занимаюсь </a>
+      </div>
+
+      <p class="text-center text-blue-900 font-bold text-lg py-6">Good bye</p>
+    </main>
+  </body>
+</html>
